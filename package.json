@@ -1,0 +1,20 @@
+{
+  "name": "aliyun-server-management-panel",
+  "version": "1.0.0",
+  "description": "阿里云转发入口机器监控和管理面板",
+  "main": "server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start",
+    "install:all": "npm install && cd backend && cnpm install && cd ../frontend && cnpm install"
+  },
+  "keywords": ["aliyun", "server", "management", "monitoring", "ssh", "ping"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}
